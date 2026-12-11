@@ -1,0 +1,1615 @@
+{
+  "version": 1,
+  "source": "approved Phase 2B selected sheets",
+  "source_pixels_rescaled": false,
+  "alpha_test": 0.5,
+  "pages": {
+    "trees": {
+      "file": "trees.webp",
+      "size": [
+        2048,
+        4096
+      ],
+      "sha256": "4f7df7e19c3c84954e782cd9a7542ca5f5ed7f483c1a49478e83698251d0960c"
+    },
+    "buildings": {
+      "file": "buildings.webp",
+      "size": [
+        2048,
+        4096
+      ],
+      "sha256": "038421d55d83c09aaa198145d7c8726c6d3bef36033006b193ec3bc17c7acfd1",
+      "glow": "buildings-glow.png"
+    },
+    "props": {
+      "file": "props.webp",
+      "size": [
+        2048,
+        4096
+      ],
+      "sha256": "80cf47a2a7acc7ea731f97c467c43ccce8541f71d1cf95cc6728f8bdec0b5acf"
+    },
+    "fauna": {
+      "file": "fauna.webp",
+      "size": [
+        2048,
+        4096
+      ],
+      "sha256": "8e0c74954ba3ee2c1a861ae9b938d8fd42a4b36b7bf256c1112be0c515cb6ae3"
+    }
+  },
+  "views": {
+    "tree-birch/ordinary": {
+      "key": "tree-birch/ordinary",
+      "family": "trees",
+      "source": "docs/art/phase2b/B2/selected/tree-birch.png",
+      "source_sha256": "9cd0b21abd689ee2cb7ced68aba5646710f6fe1861601e89cbcaeac89a9a827d",
+      "source_rect": [
+        123,
+        20,
+        566,
+        979
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "view": "ordinary",
+      "asset": "tree-birch",
+      "frame_offset": [
+        8,
+        4
+      ],
+      "foot_anchor": [
+        290,
+        983
+      ],
+      "trunk_width_px": 85.0,
+      "rect": [
+        573,
+        1166,
+        592,
+        983
+      ],
+      "page": "trees",
+      "size": [
+        592,
+        983
+      ],
+      "uv_rect": [
+        0.27978515625,
+        0.475341796875,
+        0.2890625,
+        0.239990234375
+      ]
+    },
+    "tree-birch/rime": {
+      "key": "tree-birch/rime",
+      "family": "trees",
+      "source": "docs/art/phase2b/B2/selected/tree-birch.png",
+      "source_sha256": "9cd0b21abd689ee2cb7ced68aba5646710f6fe1861601e89cbcaeac89a9a827d",
+      "source_rect": [
+        819,
+        20,
+        584,
+        979
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "view": "rime",
+      "asset": "tree-birch",
+      "frame_offset": [
+        4,
+        4
+      ],
+      "foot_anchor": [
+        290,
+        983
+      ],
+      "trunk_width_px": 87.0,
+      "rect": [
+        1189,
+        1166,
+        592,
+        983
+      ],
+      "page": "trees",
+      "size": [
+        592,
+        983
+      ],
+      "uv_rect": [
+        0.58056640625,
+        0.475341796875,
+        0.2890625,
+        0.239990234375
+      ]
+    },
+    "tree-larch/ordinary": {
+      "key": "tree-larch/ordinary",
+      "family": "trees",
+      "source": "docs/art/phase2b/B2/selected/tree-larch.png",
+      "source_sha256": "fbf33239442de7a3778c773b09746b1368263d4680fc2cc13963a5fba4b0e027",
+      "source_rect": [
+        186,
+        9,
+        516,
+        1004
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "view": "ordinary",
+      "asset": "tree-larch",
+      "frame_offset": [
+        6,
+        4
+      ],
+      "foot_anchor": [
+        275,
+        1008
+      ],
+      "trunk_width_px": 58.0,
+      "rect": [
+        1100,
+        12,
+        537,
+        1008
+      ],
+      "page": "trees",
+      "size": [
+        537,
+        1008
+      ],
+      "uv_rect": [
+        0.537109375,
+        0.7509765625,
+        0.26220703125,
+        0.24609375
+      ]
+    },
+    "tree-larch/rime": {
+      "key": "tree-larch/rime",
+      "family": "trees",
+      "source": "docs/art/phase2b/B2/selected/tree-larch.png",
+      "source_sha256": "fbf33239442de7a3778c773b09746b1368263d4680fc2cc13963a5fba4b0e027",
+      "source_rect": [
+        819,
+        9,
+        528,
+        1004
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "view": "rime",
+      "asset": "tree-larch",
+      "frame_offset": [
+        4,
+        4
+      ],
+      "foot_anchor": [
+        275,
+        1008
+      ],
+      "trunk_width_px": 58.0,
+      "rect": [
+        12,
+        1166,
+        537,
+        1008
+      ],
+      "page": "trees",
+      "size": [
+        537,
+        1008
+      ],
+      "uv_rect": [
+        0.005859375,
+        0.46923828125,
+        0.26220703125,
+        0.24609375
+      ]
+    },
+    "tree-oak/ordinary": {
+      "key": "tree-oak/ordinary",
+      "family": "trees",
+      "source": "docs/art/phase2b/B2/selected/tree-oak.png",
+      "source_sha256": "57d2dfa82f6fba4c71e97db015d23378e1102d7edd8f8d41a9583203e2299791",
+      "source_rect": [
+        26,
+        26,
+        832,
+        845
+      ],
+      "source_size": [
+        1752,
+        897
+      ],
+      "view": "ordinary",
+      "asset": "tree-oak",
+      "frame_offset": [
+        11,
+        5
+      ],
+      "foot_anchor": [
+        407,
+        850
+      ],
+      "trunk_width_px": 156.0,
+      "rect": [
+        12,
+        2198,
+        847,
+        850
+      ],
+      "page": "trees",
+      "size": [
+        847,
+        850
+      ],
+      "uv_rect": [
+        0.005859375,
+        0.255859375,
+        0.41357421875,
+        0.20751953125
+      ]
+    },
+    "tree-oak/rime": {
+      "key": "tree-oak/rime",
+      "family": "trees",
+      "source": "docs/art/phase2b/B2/selected/tree-oak.png",
+      "source_sha256": "57d2dfa82f6fba4c71e97db015d23378e1102d7edd8f8d41a9583203e2299791",
+      "source_rect": [
+        889,
+        25,
+        838,
+        846
+      ],
+      "source_size": [
+        1752,
+        897
+      ],
+      "view": "rime",
+      "asset": "tree-oak",
+      "frame_offset": [
+        4,
+        4
+      ],
+      "foot_anchor": [
+        407,
+        850
+      ],
+      "trunk_width_px": 159.0,
+      "rect": [
+        883,
+        2198,
+        847,
+        850
+      ],
+      "page": "trees",
+      "size": [
+        847,
+        850
+      ],
+      "uv_rect": [
+        0.43115234375,
+        0.255859375,
+        0.41357421875,
+        0.20751953125
+      ]
+    },
+    "tree-spruce/ordinary": {
+      "key": "tree-spruce/ordinary",
+      "family": "trees",
+      "source": "docs/art/phase2b/B2/selected/tree-spruce.png",
+      "source_sha256": "04f1756d786e08f6c7a997f1bcf9bf7c02481d9c9270a5681d66dfddad07ab38",
+      "source_rect": [
+        131,
+        37,
+        495,
+        1126
+      ],
+      "source_size": [
+        1312,
+        1199
+      ],
+      "view": "ordinary",
+      "asset": "tree-spruce",
+      "frame_offset": [
+        4,
+        4
+      ],
+      "foot_anchor": [
+        257,
+        1130
+      ],
+      "trunk_width_px": 74.0,
+      "rect": [
+        12,
+        12,
+        520,
+        1130
+      ],
+      "page": "trees",
+      "size": [
+        520,
+        1130
+      ],
+      "uv_rect": [
+        0.005859375,
+        0.72119140625,
+        0.25390625,
+        0.27587890625
+      ]
+    },
+    "tree-spruce/rime": {
+      "key": "tree-spruce/rime",
+      "family": "trees",
+      "source": "docs/art/phase2b/B2/selected/tree-spruce.png",
+      "source_sha256": "04f1756d786e08f6c7a997f1bcf9bf7c02481d9c9270a5681d66dfddad07ab38",
+      "source_rect": [
+        678,
+        37,
+        505,
+        1126
+      ],
+      "source_size": [
+        1312,
+        1199
+      ],
+      "view": "rime",
+      "asset": "tree-spruce",
+      "frame_offset": [
+        11,
+        4
+      ],
+      "foot_anchor": [
+        257,
+        1130
+      ],
+      "trunk_width_px": 74.0,
+      "rect": [
+        556,
+        12,
+        520,
+        1130
+      ],
+      "page": "trees",
+      "size": [
+        520,
+        1130
+      ],
+      "uv_rect": [
+        0.271484375,
+        0.72119140625,
+        0.25390625,
+        0.27587890625
+      ]
+    },
+    "ski-hall/front": {
+      "key": "ski-hall/front",
+      "family": "buildings",
+      "source": "docs/art/phase2b/B2/selected/ski-hall.png",
+      "source_sha256": "07a721901388e8334ffd4628afa9a6f909c617ab39f236bac1bcd5264751ed00",
+      "source_rect": [
+        202,
+        15,
+        1133,
+        392
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "view": "front",
+      "asset": "ski-hall",
+      "frame_offset": [
+        0,
+        0
+      ],
+      "rect": [
+        524,
+        1528,
+        1133,
+        392
+      ],
+      "page": "buildings",
+      "size": [
+        1133,
+        392
+      ],
+      "uv_rect": [
+        0.255859375,
+        0.53125,
+        0.55322265625,
+        0.095703125
+      ]
+    },
+    "ski-hall/side": {
+      "key": "ski-hall/side",
+      "family": "buildings",
+      "source": "docs/art/phase2b/B2/selected/ski-hall.png",
+      "source_sha256": "07a721901388e8334ffd4628afa9a6f909c617ab39f236bac1bcd5264751ed00",
+      "source_rect": [
+        309,
+        422,
+        916,
+        322
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "view": "side",
+      "asset": "ski-hall",
+      "frame_offset": [
+        0,
+        0
+      ],
+      "rect": [
+        764,
+        1954,
+        916,
+        322
+      ],
+      "page": "buildings",
+      "size": [
+        916,
+        322
+      ],
+      "uv_rect": [
+        0.373046875,
+        0.4443359375,
+        0.447265625,
+        0.07861328125
+      ]
+    },
+    "ski-hall/roof": {
+      "key": "ski-hall/roof",
+      "family": "buildings",
+      "source": "docs/art/phase2b/B2/selected/ski-hall.png",
+      "source_sha256": "07a721901388e8334ffd4628afa9a6f909c617ab39f236bac1bcd5264751ed00",
+      "source_rect": [
+        215,
+        769,
+        1106,
+        242
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "view": "roof",
+      "asset": "ski-hall",
+      "frame_offset": [
+        0,
+        0
+      ],
+      "rect": [
+        12,
+        2340,
+        1106,
+        242
+      ],
+      "page": "buildings",
+      "size": [
+        1106,
+        242
+      ],
+      "uv_rect": [
+        0.005859375,
+        0.36962890625,
+        0.5400390625,
+        0.05908203125
+      ]
+    },
+    "summit-restaurant/front": {
+      "key": "summit-restaurant/front",
+      "family": "buildings",
+      "source": "docs/art/phase2b/B2/selected/summit-restaurant.png",
+      "source_sha256": "6bd8ce4ab1a36d1c87ff6f68a04e723978f677ee473ad8fc42a26b26ebc943be",
+      "source_rect": [
+        31,
+        72,
+        962,
+        442
+      ],
+      "source_size": [
+        1024,
+        1536
+      ],
+      "view": "front",
+      "asset": "summit-restaurant",
+      "frame_offset": [
+        0,
+        0
+      ],
+      "rect": [
+        12,
+        1062,
+        962,
+        442
+      ],
+      "page": "buildings",
+      "size": [
+        962,
+        442
+      ],
+      "uv_rect": [
+        0.005859375,
+        0.6328125,
+        0.4697265625,
+        0.10791015625
+      ]
+    },
+    "summit-restaurant/side": {
+      "key": "summit-restaurant/side",
+      "family": "buildings",
+      "source": "docs/art/phase2b/B2/selected/summit-restaurant.png",
+      "source_sha256": "6bd8ce4ab1a36d1c87ff6f68a04e723978f677ee473ad8fc42a26b26ebc943be",
+      "source_rect": [
+        251,
+        568,
+        521,
+        457
+      ],
+      "source_size": [
+        1024,
+        1536
+      ],
+      "view": "side",
+      "asset": "summit-restaurant",
+      "frame_offset": [
+        0,
+        0
+      ],
+      "rect": [
+        12,
+        581,
+        521,
+        457
+      ],
+      "page": "buildings",
+      "size": [
+        521,
+        457
+      ],
+      "uv_rect": [
+        0.005859375,
+        0.74658203125,
+        0.25439453125,
+        0.111572265625
+      ]
+    },
+    "summit-restaurant/roof": {
+      "key": "summit-restaurant/roof",
+      "family": "buildings",
+      "source": "docs/art/phase2b/B2/selected/summit-restaurant.png",
+      "source_sha256": "6bd8ce4ab1a36d1c87ff6f68a04e723978f677ee473ad8fc42a26b26ebc943be",
+      "source_rect": [
+        57,
+        1095,
+        910,
+        411
+      ],
+      "source_size": [
+        1024,
+        1536
+      ],
+      "view": "roof",
+      "asset": "summit-restaurant",
+      "frame_offset": [
+        0,
+        0
+      ],
+      "rect": [
+        998,
+        1062,
+        910,
+        411
+      ],
+      "page": "buildings",
+      "size": [
+        910,
+        411
+      ],
+      "uv_rect": [
+        0.4873046875,
+        0.640380859375,
+        0.4443359375,
+        0.100341796875
+      ]
+    },
+    "cafe-cabin/front": {
+      "key": "cafe-cabin/front",
+      "family": "buildings",
+      "source": "docs/art/phase2b/B2/selected/cafe-cabin.png",
+      "source_sha256": "de4f65cdfbd6c964aa63f5789d2f3d1d3936fff2fabb5f1bd177aa0b64945f95",
+      "source_rect": [
+        231,
+        41,
+        563,
+        545
+      ],
+      "source_size": [
+        1024,
+        1536
+      ],
+      "view": "front",
+      "asset": "cafe-cabin",
+      "frame_offset": [
+        0,
+        0
+      ],
+      "rect": [
+        12,
+        12,
+        563,
+        545
+      ],
+      "page": "buildings",
+      "size": [
+        563,
+        545
+      ],
+      "uv_rect": [
+        0.005859375,
+        0.864013671875,
+        0.27490234375,
+        0.133056640625
+      ]
+    },
+    "cafe-cabin/side": {
+      "key": "cafe-cabin/side",
+      "family": "buildings",
+      "source": "docs/art/phase2b/B2/selected/cafe-cabin.png",
+      "source_sha256": "de4f65cdfbd6c964aa63f5789d2f3d1d3936fff2fabb5f1bd177aa0b64945f95",
+      "source_rect": [
+        280,
+        611,
+        462,
+        471
+      ],
+      "source_size": [
+        1024,
+        1536
+      ],
+      "view": "side",
+      "asset": "cafe-cabin",
+      "frame_offset": [
+        0,
+        0
+      ],
+      "rect": [
+        1440,
+        12,
+        462,
+        471
+      ],
+      "page": "buildings",
+      "size": [
+        462,
+        471
+      ],
+      "uv_rect": [
+        0.703125,
+        0.882080078125,
+        0.2255859375,
+        0.114990234375
+      ]
+    },
+    "cafe-cabin/roof": {
+      "key": "cafe-cabin/roof",
+      "family": "buildings",
+      "source": "docs/art/phase2b/B2/selected/cafe-cabin.png",
+      "source_sha256": "de4f65cdfbd6c964aa63f5789d2f3d1d3936fff2fabb5f1bd177aa0b64945f95",
+      "source_rect": [
+        148,
+        1122,
+        728,
+        362
+      ],
+      "source_size": [
+        1024,
+        1536
+      ],
+      "view": "roof",
+      "asset": "cafe-cabin",
+      "frame_offset": [
+        0,
+        0
+      ],
+      "rect": [
+        12,
+        1954,
+        728,
+        362
+      ],
+      "page": "buildings",
+      "size": [
+        728,
+        362
+      ],
+      "uv_rect": [
+        0.005859375,
+        0.4345703125,
+        0.35546875,
+        0.08837890625
+      ]
+    },
+    "lookout-deck/front": {
+      "key": "lookout-deck/front",
+      "family": "buildings",
+      "source": "docs/art/phase2b/B2/selected/lookout-deck.png",
+      "source_sha256": "13f3ac69425a75f2247c7dfebabd1c430997aba7fa2c066f30fd9e70e8c5b714",
+      "source_rect": [
+        104,
+        79,
+        817,
+        472
+      ],
+      "source_size": [
+        1024,
+        1536
+      ],
+      "view": "front",
+      "asset": "lookout-deck",
+      "frame_offset": [
+        0,
+        0
+      ],
+      "rect": [
+        599,
+        12,
+        817,
+        472
+      ],
+      "page": "buildings",
+      "size": [
+        817,
+        472
+      ],
+      "uv_rect": [
+        0.29248046875,
+        0.8818359375,
+        0.39892578125,
+        0.115234375
+      ]
+    },
+    "lookout-deck/side": {
+      "key": "lookout-deck/side",
+      "family": "buildings",
+      "source": "docs/art/phase2b/B2/selected/lookout-deck.png",
+      "source_sha256": "13f3ac69425a75f2247c7dfebabd1c430997aba7fa2c066f30fd9e70e8c5b714",
+      "source_rect": [
+        270,
+        596,
+        488,
+        402
+      ],
+      "source_size": [
+        1024,
+        1536
+      ],
+      "view": "side",
+      "asset": "lookout-deck",
+      "frame_offset": [
+        0,
+        0
+      ],
+      "rect": [
+        12,
+        1528,
+        488,
+        402
+      ],
+      "page": "buildings",
+      "size": [
+        488,
+        402
+      ],
+      "uv_rect": [
+        0.005859375,
+        0.52880859375,
+        0.23828125,
+        0.09814453125
+      ]
+    },
+    "lookout-deck/plan": {
+      "key": "lookout-deck/plan",
+      "family": "buildings",
+      "source": "docs/art/phase2b/B2/selected/lookout-deck.png",
+      "source_sha256": "13f3ac69425a75f2247c7dfebabd1c430997aba7fa2c066f30fd9e70e8c5b714",
+      "source_rect": [
+        166,
+        1037,
+        691,
+        451
+      ],
+      "source_size": [
+        1024,
+        1536
+      ],
+      "view": "plan",
+      "asset": "lookout-deck",
+      "frame_offset": [
+        0,
+        0
+      ],
+      "rect": [
+        557,
+        581,
+        691,
+        451
+      ],
+      "page": "buildings",
+      "size": [
+        691,
+        451
+      ],
+      "uv_rect": [
+        0.27197265625,
+        0.748046875,
+        0.33740234375,
+        0.110107421875
+      ]
+    },
+    "piste-signs/left": {
+      "key": "piste-signs/left",
+      "family": "props",
+      "source": "docs/art/phase2b/B2/selected/piste-signs.png",
+      "source_sha256": "a859460bda68c991f9250cd8b4c8f7a6b912fb8afd20c0a6d4ae06c612e8a73f",
+      "source_rect": [
+        36,
+        17,
+        477,
+        691
+      ],
+      "source_size": [
+        2172,
+        724
+      ],
+      "view": "left",
+      "asset": "piste-signs",
+      "frame_offset": [
+        0,
+        0
+      ],
+      "rect": [
+        12,
+        981,
+        477,
+        691
+      ],
+      "page": "props",
+      "size": [
+        477,
+        691
+      ],
+      "uv_rect": [
+        0.005859375,
+        0.591796875,
+        0.23291015625,
+        0.168701171875
+      ]
+    },
+    "piste-signs/right": {
+      "key": "piste-signs/right",
+      "family": "props",
+      "source": "docs/art/phase2b/B2/selected/piste-signs.png",
+      "source_sha256": "a859460bda68c991f9250cd8b4c8f7a6b912fb8afd20c0a6d4ae06c612e8a73f",
+      "source_rect": [
+        661,
+        18,
+        495,
+        690
+      ],
+      "source_size": [
+        2172,
+        724
+      ],
+      "view": "right",
+      "asset": "piste-signs",
+      "frame_offset": [
+        0,
+        0
+      ],
+      "rect": [
+        1030,
+        981,
+        495,
+        690
+      ],
+      "page": "props",
+      "size": [
+        495,
+        690
+      ],
+      "uv_rect": [
+        0.5029296875,
+        0.592041015625,
+        0.24169921875,
+        0.16845703125
+      ]
+    },
+    "piste-signs/map": {
+      "key": "piste-signs/map",
+      "family": "props",
+      "source": "docs/art/phase2b/B2/selected/piste-signs.png",
+      "source_sha256": "a859460bda68c991f9250cd8b4c8f7a6b912fb8afd20c0a6d4ae06c612e8a73f",
+      "source_rect": [
+        1255,
+        17,
+        493,
+        691
+      ],
+      "source_size": [
+        2172,
+        724
+      ],
+      "view": "map",
+      "asset": "piste-signs",
+      "frame_offset": [
+        0,
+        0
+      ],
+      "rect": [
+        513,
+        981,
+        493,
+        691
+      ],
+      "page": "props",
+      "size": [
+        493,
+        691
+      ],
+      "uv_rect": [
+        0.25048828125,
+        0.591796875,
+        0.24072265625,
+        0.168701171875
+      ]
+    },
+    "piste-signs/caution": {
+      "key": "piste-signs/caution",
+      "family": "props",
+      "source": "docs/art/phase2b/B2/selected/piste-signs.png",
+      "source_sha256": "a859460bda68c991f9250cd8b4c8f7a6b912fb8afd20c0a6d4ae06c612e8a73f",
+      "source_rect": [
+        1831,
+        49,
+        297,
+        659
+      ],
+      "source_size": [
+        2172,
+        724
+      ],
+      "view": "caution",
+      "asset": "piste-signs",
+      "frame_offset": [
+        0,
+        0
+      ],
+      "rect": [
+        1549,
+        981,
+        297,
+        659
+      ],
+      "page": "props",
+      "size": [
+        297,
+        659
+      ],
+      "uv_rect": [
+        0.75634765625,
+        0.599609375,
+        0.14501953125,
+        0.160888671875
+      ]
+    },
+    "safety-fence/mesh": {
+      "key": "safety-fence/mesh",
+      "family": "props",
+      "source": "docs/art/phase2b/B2/selected/safety-fence.png",
+      "source_sha256": "cab4b9617234e77416f63950900050a4599f029225bbfaf44241e55eeaf333d3",
+      "source_rect": [
+        132,
+        59,
+        1511,
+        375
+      ],
+      "source_size": [
+        1774,
+        887
+      ],
+      "view": "mesh",
+      "asset": "safety-fence",
+      "frame_offset": [
+        0,
+        0
+      ],
+      "rect": [
+        12,
+        1696,
+        1511,
+        375
+      ],
+      "page": "props",
+      "size": [
+        1511,
+        375
+      ],
+      "uv_rect": [
+        0.005859375,
+        0.494384765625,
+        0.73779296875,
+        0.091552734375
+      ]
+    },
+    "safety-fence/wood": {
+      "key": "safety-fence/wood",
+      "family": "props",
+      "source": "docs/art/phase2b/B2/selected/safety-fence.png",
+      "source_sha256": "cab4b9617234e77416f63950900050a4599f029225bbfaf44241e55eeaf333d3",
+      "source_rect": [
+        126,
+        488,
+        1519,
+        364
+      ],
+      "source_size": [
+        1774,
+        887
+      ],
+      "view": "wood",
+      "asset": "safety-fence",
+      "frame_offset": [
+        0,
+        0
+      ],
+      "rect": [
+        12,
+        2095,
+        1519,
+        364
+      ],
+      "page": "props",
+      "size": [
+        1519,
+        364
+      ],
+      "uv_rect": [
+        0.005859375,
+        0.399658203125,
+        0.74169921875,
+        0.0888671875
+      ]
+    },
+    "snow-cannon/front": {
+      "key": "snow-cannon/front",
+      "family": "props",
+      "source": "docs/art/phase2b/B2/selected/snow-cannon.png",
+      "source_sha256": "6d73f469247a481bbe32a3947c5403b759bfd2e9192b8c8bb661799d0df80673",
+      "source_rect": [
+        220,
+        44,
+        593,
+        820
+      ],
+      "source_size": [
+        1774,
+        887
+      ],
+      "view": "front",
+      "asset": "snow-cannon",
+      "frame_offset": [
+        0,
+        0
+      ],
+      "rect": [
+        1219,
+        12,
+        593,
+        820
+      ],
+      "page": "props",
+      "size": [
+        593,
+        820
+      ],
+      "uv_rect": [
+        0.59521484375,
+        0.796875,
+        0.28955078125,
+        0.2001953125
+      ]
+    },
+    "snow-cannon/side": {
+      "key": "snow-cannon/side",
+      "family": "props",
+      "source": "docs/art/phase2b/B2/selected/snow-cannon.png",
+      "source_sha256": "6d73f469247a481bbe32a3947c5403b759bfd2e9192b8c8bb661799d0df80673",
+      "source_rect": [
+        961,
+        45,
+        601,
+        825
+      ],
+      "source_size": [
+        1774,
+        887
+      ],
+      "view": "side",
+      "asset": "snow-cannon",
+      "frame_offset": [
+        0,
+        0
+      ],
+      "rect": [
+        594,
+        12,
+        601,
+        825
+      ],
+      "page": "props",
+      "size": [
+        601,
+        825
+      ],
+      "uv_rect": [
+        0.2900390625,
+        0.795654296875,
+        0.29345703125,
+        0.201416015625
+      ]
+    },
+    "night-lamp/front": {
+      "key": "night-lamp/front",
+      "family": "props",
+      "source": "docs/art/phase2b/B2/selected/night-lamp.png",
+      "source_sha256": "bb2938ea9674cc38b8250b63417c2a1a9e69ad50bca4162d95b9a3503bda4aac",
+      "source_rect": [
+        398,
+        43,
+        408,
+        945
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "view": "front",
+      "asset": "night-lamp",
+      "frame_offset": [
+        0,
+        0
+      ],
+      "rect": [
+        12,
+        12,
+        408,
+        945
+      ],
+      "page": "props",
+      "size": [
+        408,
+        945
+      ],
+      "uv_rect": [
+        0.005859375,
+        0.766357421875,
+        0.19921875,
+        0.230712890625
+      ]
+    },
+    "night-lamp/side": {
+      "key": "night-lamp/side",
+      "family": "props",
+      "source": "docs/art/phase2b/B2/selected/night-lamp.png",
+      "source_sha256": "bb2938ea9674cc38b8250b63417c2a1a9e69ad50bca4162d95b9a3503bda4aac",
+      "source_rect": [
+        981,
+        53,
+        126,
+        938
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "view": "side",
+      "asset": "night-lamp",
+      "frame_offset": [
+        0,
+        0
+      ],
+      "rect": [
+        444,
+        12,
+        126,
+        938
+      ],
+      "page": "props",
+      "size": [
+        126,
+        938
+      ],
+      "uv_rect": [
+        0.216796875,
+        0.76806640625,
+        0.0615234375,
+        0.22900390625
+      ]
+    },
+    "night-lamp/lens": {
+      "key": "night-lamp/lens",
+      "family": "props",
+      "source": "docs/art/phase2b/B2/selected/night-lamp.png",
+      "source_sha256": "bb2938ea9674cc38b8250b63417c2a1a9e69ad50bca4162d95b9a3503bda4aac",
+      "source_rect": [
+        748,
+        731,
+        132,
+        131
+      ],
+      "source_size": [
+        1536,
+        1024
+      ],
+      "view": "lens",
+      "asset": "night-lamp",
+      "frame_offset": [
+        0,
+        0
+      ],
+      "rect": [
+        1555,
+        2095,
+        132,
+        131
+      ],
+      "page": "props",
+      "size": [
+        132,
+        131
+      ],
+      "uv_rect": [
+        0.75927734375,
+        0.45654296875,
+        0.064453125,
+        0.031982421875
+      ]
+    },
+    "roe-deer/graze": {
+      "key": "roe-deer/graze",
+      "family": "fauna",
+      "source": "docs/art/phase2b/B2/selected/roe-deer.png",
+      "source_sha256": "9f3cbeb9cd0776347aa266dc2ec4713de1dbe84a305b6a0914a5e92bb61009a9",
+      "source_rect": [
+        72,
+        219,
+        599,
+        460
+      ],
+      "source_size": [
+        2172,
+        724
+      ],
+      "view": "graze",
+      "asset": "roe-deer",
+      "frame_offset": [
+        0,
+        0
+      ],
+      "rect": [
+        12,
+        2133,
+        599,
+        460
+      ],
+      "page": "fauna",
+      "size": [
+        599,
+        460
+      ],
+      "uv_rect": [
+        0.005859375,
+        0.366943359375,
+        0.29248046875,
+        0.1123046875
+      ]
+    },
+    "roe-deer/walk": {
+      "key": "roe-deer/walk",
+      "family": "fauna",
+      "source": "docs/art/phase2b/B2/selected/roe-deer.png",
+      "source_sha256": "9f3cbeb9cd0776347aa266dc2ec4713de1dbe84a305b6a0914a5e92bb61009a9",
+      "source_rect": [
+        771,
+        98,
+        707,
+        581
+      ],
+      "source_size": [
+        2172,
+        724
+      ],
+      "view": "walk",
+      "asset": "roe-deer",
+      "frame_offset": [
+        0,
+        0
+      ],
+      "rect": [
+        12,
+        1528,
+        707,
+        581
+      ],
+      "page": "fauna",
+      "size": [
+        707,
+        581
+      ],
+      "uv_rect": [
+        0.005859375,
+        0.485107421875,
+        0.34521484375,
+        0.141845703125
+      ]
+    },
+    "roe-deer/alert": {
+      "key": "roe-deer/alert",
+      "family": "fauna",
+      "source": "docs/art/phase2b/B2/selected/roe-deer.png",
+      "source_sha256": "9f3cbeb9cd0776347aa266dc2ec4713de1dbe84a305b6a0914a5e92bb61009a9",
+      "source_rect": [
+        1557,
+        32,
+        540,
+        647
+      ],
+      "source_size": [
+        2172,
+        724
+      ],
+      "view": "alert",
+      "asset": "roe-deer",
+      "frame_offset": [
+        0,
+        0
+      ],
+      "rect": [
+        977,
+        794,
+        540,
+        647
+      ],
+      "page": "fauna",
+      "size": [
+        540,
+        647
+      ],
+      "uv_rect": [
+        0.47705078125,
+        0.648193359375,
+        0.263671875,
+        0.157958984375
+      ]
+    },
+    "magpie/stand": {
+      "key": "magpie/stand",
+      "family": "fauna",
+      "source": "docs/art/phase2b/B2/selected/magpie.png",
+      "source_sha256": "503e7f314849e852f624d1f93814f5154a719e3740124d62060fb7bb3c466b62",
+      "source_rect": [
+        89,
+        178,
+        898,
+        549
+      ],
+      "source_size": [
+        2079,
+        756
+      ],
+      "view": "stand",
+      "asset": "magpie",
+      "frame_offset": [
+        0,
+        0
+      ],
+      "rect": [
+        743,
+        1528,
+        898,
+        549
+      ],
+      "page": "fauna",
+      "size": [
+        898,
+        549
+      ],
+      "uv_rect": [
+        0.36279296875,
+        0.492919921875,
+        0.4384765625,
+        0.134033203125
+      ]
+    },
+    "magpie/land": {
+      "key": "magpie/land",
+      "family": "fauna",
+      "source": "docs/art/phase2b/B2/selected/magpie.png",
+      "source_sha256": "503e7f314849e852f624d1f93814f5154a719e3740124d62060fb7bb3c466b62",
+      "source_rect": [
+        1079,
+        16,
+        941,
+        710
+      ],
+      "source_size": [
+        2079,
+        756
+      ],
+      "view": "land",
+      "asset": "magpie",
+      "frame_offset": [
+        0,
+        0
+      ],
+      "rect": [
+        12,
+        794,
+        941,
+        710
+      ],
+      "page": "fauna",
+      "size": [
+        941,
+        710
+      ],
+      "uv_rect": [
+        0.005859375,
+        0.6328125,
+        0.45947265625,
+        0.17333984375
+      ]
+    },
+    "grey-squirrel/sit": {
+      "key": "grey-squirrel/sit",
+      "family": "fauna",
+      "source": "docs/art/phase2b/B2/selected/grey-squirrel.png",
+      "source_sha256": "87ff21f040a28e9a269c743ffcf12c3fff6c86a683d30e30fb25623b21bb6214",
+      "source_rect": [
+        34,
+        18,
+        750,
+        758
+      ],
+      "source_size": [
+        1941,
+        810
+      ],
+      "view": "sit",
+      "asset": "grey-squirrel",
+      "frame_offset": [
+        0,
+        0
+      ],
+      "rect": [
+        12,
+        12,
+        750,
+        758
+      ],
+      "page": "fauna",
+      "size": [
+        750,
+        758
+      ],
+      "uv_rect": [
+        0.005859375,
+        0.81201171875,
+        0.3662109375,
+        0.18505859375
+      ]
+    },
+    "grey-squirrel/walk": {
+      "key": "grey-squirrel/walk",
+      "family": "fauna",
+      "source": "docs/art/phase2b/B2/selected/grey-squirrel.png",
+      "source_sha256": "87ff21f040a28e9a269c743ffcf12c3fff6c86a683d30e30fb25623b21bb6214",
+      "source_rect": [
+        863,
+        46,
+        1020,
+        728
+      ],
+      "source_size": [
+        1941,
+        810
+      ],
+      "view": "walk",
+      "asset": "grey-squirrel",
+      "frame_offset": [
+        0,
+        0
+      ],
+      "rect": [
+        786,
+        12,
+        1020,
+        728
+      ],
+      "page": "fauna",
+      "size": [
+        1020,
+        728
+      ],
+      "uv_rect": [
+        0.3837890625,
+        0.8193359375,
+        0.498046875,
+        0.177734375
+      ]
+    }
+  },
+  "tree_pairs": {
+    "birch": {
+      "ordinary": "tree-birch/ordinary",
+      "rime": "tree-birch/rime",
+      "frame_size": [
+        592,
+        983
+      ],
+      "foot_anchor": [
+        290,
+        983
+      ]
+    },
+    "larch": {
+      "ordinary": "tree-larch/ordinary",
+      "rime": "tree-larch/rime",
+      "frame_size": [
+        537,
+        1008
+      ],
+      "foot_anchor": [
+        275,
+        1008
+      ]
+    },
+    "oak": {
+      "ordinary": "tree-oak/ordinary",
+      "rime": "tree-oak/rime",
+      "frame_size": [
+        847,
+        850
+      ],
+      "foot_anchor": [
+        407,
+        850
+      ]
+    },
+    "spruce": {
+      "ordinary": "tree-spruce/ordinary",
+      "rime": "tree-spruce/rime",
+      "frame_size": [
+        520,
+        1130
+      ],
+      "foot_anchor": [
+        257,
+        1130
+      ]
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+ "textures/paper-kit/kit.webp": {
+  "source": "textures/paper-kit/kit.png",
+  "sha256": "0899eb85ce5e8c201158bcf05f303d2c8f29497b78ba36765fcb50c380745ff8",
+  "pngBytes": 8103739,
+  "webpBytes": 5926882
+ },
+ "textures/paper-kit/fable.webp": {
+  "source": "textures/paper-kit/fable.png",
+  "sha256": "ee401b765c2ad0a950f97346dc21c9b1d80af7c5e036ef2a6ad3f32eafad4249",
+  "pngBytes": 578532,
+  "webpBytes": 385388
+ },
+ "textures/phase3-environment/trees.webp": {
+  "source": "textures/phase3-environment/trees.png",
+  "sha256": "4f7df7e19c3c84954e782cd9a7542ca5f5ed7f483c1a49478e83698251d0960c",
+  "pngBytes": 7204441,
+  "webpBytes": 4961944
+ },
+ "textures/phase3-environment/buildings.webp": {
+  "source": "textures/phase3-environment/buildings.png",
+  "sha256": "038421d55d83c09aaa198145d7c8726c6d3bef36033006b193ec3bc17c7acfd1",
+  "pngBytes": 6414408,
+  "webpBytes": 4236172
+ },
+ "textures/phase3-environment/props.webp": {
+  "source": "textures/phase3-environment/props.png",
+  "sha256": "80cf47a2a7acc7ea731f97c467c43ccce8541f71d1cf95cc6728f8bdec0b5acf",
+  "pngBytes": 5408260,
+  "webpBytes": 3737822
+ },
+ "textures/phase3-environment/fauna.webp": {
+  "source": "textures/phase3-environment/fauna.png",
+  "sha256": "8e0c74954ba3ee2c1a861ae9b938d8fd42a4b36b7bf256c1112be0c515cb6ae3",
+  "pngBytes": 4232571,
+  "webpBytes": 2747844
+ },
+ "textures/phase3-elements/prints-0.webp": {
+  "source": "textures/phase3-elements/prints-0.png",
+  "sha256": "11790844dddb1841a7c5f692a901b0a4dd07789168dc7f5c09d73612a20b3f59",
+  "pngBytes": 3811902,
+  "webpBytes": 2628200
+ },
+ "textures/phase3-elements/prints-1.webp": {
+  "source": "textures/phase3-elements/prints-1.png",
+  "sha256": "08041070129a4807d0541f935b1b2eb0e6f82111456d421191b72aace98a8c31",
+  "pngBytes": 4112310,
+  "webpBytes": 2787930
+ },
+ "textures/phase3-elements/prints-2.webp": {
+  "source": "textures/phase3-elements/prints-2.png",
+  "sha256": "d6daa9f345d35c416620d063ee5a55403261bca600f04e1a558e707973354121",
+  "pngBytes": 2056448,
+  "webpBytes": 1428064
+ },
+ "textures/art/animals.webp": {
+  "source": "textures/art/animals.png",
+  "sha256": "78fd7477f835b7ad8525c8f1a5f459ef334ebd5b05388cf169c0aff5258d6938",
+  "pngBytes": 5315646,
+  "webpBytes": 3920264
+ },
+ "models/lifts-stations-r18.webp": {
+  "source": "models/lifts-stations-r18.png",
+  "sha256": "67e5fed90b6bc1cf82aff02b75afbdf8422530c9ee30f569600cc38a0398fbce",
+  "pngBytes": 2605755,
+  "webpBytes": 1815898
+ },
+ "textures/paper/print_atlas.webp": {
+  "source": "textures/paper/print_atlas.png",
+  "sha256": "82c3e00a0dec8c783f2af926646beead47133b3ea1613ba9c8e7b51de2856d0b",
+  "pngBytes": 1543614,
+  "webpBytes": 374474
+ }
+}
