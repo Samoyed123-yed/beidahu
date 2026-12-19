@@ -1,0 +1,1 @@
+function e(){let e=new Map,t={on(n,r){let i=e.get(n);return i||e.set(n,i=new Set),i.add(r),()=>t.off(n,r)},once(e,n){let r=t.on(e,e=>{r(),n(e)});return r},off(t,n){let r=e.get(t);r&&r.delete(n)},emit(t,n){let r=e.get(t);if(r&&r.size!==0)for(let e of[...r])try{e(n)}catch(e){console.error(`[bus] handler threw for event`,t,e)}},clear(){e.clear()}};return t}var t=e();export{t};

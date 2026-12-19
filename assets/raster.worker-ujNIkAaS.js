@@ -1,0 +1,1 @@
+(function(){self.onmessage=({data:e})=>{try{let{width:t,height:n}=e,r=new OffscreenCanvas(t,n),i=r.getContext(`2d`,{willReadFrequently:!0});i.drawImage(e,0,0);let a=i.getImageData(0,0,t,n).data.buffer;self.postMessage(a,[a]),r.width=r.height=0}catch{self.postMessage(null)}finally{e.close()}}})();

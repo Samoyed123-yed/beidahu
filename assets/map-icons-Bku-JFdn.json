@@ -1,0 +1,434 @@
+{
+ "image": "map-icons.png",
+ "size": [
+  1024,
+  1044
+ ],
+ "icons": {
+  "tree_spruce": [
+   2,
+   2,
+   77,
+   176
+  ],
+  "tree_spruce_rime": [
+   81,
+   2,
+   79,
+   176
+  ],
+  "tree_birch": [
+   162,
+   2,
+   102,
+   176
+  ],
+  "tree_birch_rime": [
+   266,
+   2,
+   105,
+   176
+  ],
+  "tree_larch": [
+   373,
+   2,
+   91,
+   176
+  ],
+  "tree_larch_rime": [
+   466,
+   2,
+   93,
+   176
+  ],
+  "tree_oak": [
+   561,
+   2,
+   173,
+   176
+  ],
+  "tree_oak_rime": [
+   736,
+   2,
+   174,
+   176
+  ],
+  "squirrel": [
+   2,
+   180,
+   174,
+   176
+  ],
+  "cannon": [
+   178,
+   180,
+   129,
+   176
+  ],
+  "sign": [
+   309,
+   180,
+   121,
+   176
+  ],
+  "gondola": [
+   432,
+   180,
+   133,
+   176
+  ],
+  "tower": [
+   567,
+   180,
+   124,
+   176
+  ],
+  "lamp": [
+   693,
+   180,
+   90,
+   176
+  ],
+  "snowman": [
+   785,
+   180,
+   149,
+   176
+  ],
+  "rabbit": [
+   2,
+   358,
+   153,
+   176
+  ],
+  "ice_bunny": [
+   157,
+   358,
+   106,
+   176
+  ],
+  "ice_dala_horse": [
+   265,
+   358,
+   169,
+   176
+  ],
+  "ice_reindeer": [
+   436,
+   358,
+   128,
+   176
+  ],
+  "record_player": [
+   566,
+   358,
+   98,
+   176
+  ],
+  "snow_globe": [
+   666,
+   358,
+   163,
+   176
+  ],
+  "tube_hut": [
+   831,
+   358,
+   106,
+   176
+  ],
+  "ice_heart": [
+   2,
+   536,
+   176,
+   174
+  ],
+  "cafe": [
+   180,
+   536,
+   176,
+   171
+  ],
+  "chair": [
+   358,
+   536,
+   176,
+   160
+  ],
+  "deer": [
+   536,
+   536,
+   176,
+   145
+  ],
+  "deer_graze": [
+   714,
+   536,
+   176,
+   135
+  ],
+  "station_summit": [
+   2,
+   712,
+   176,
+   134
+  ],
+  "fox": [
+   180,
+   712,
+   176,
+   131
+  ],
+  "envelope": [
+   358,
+   712,
+   176,
+   125
+  ],
+  "igloo": [
+   536,
+   712,
+   176,
+   123
+  ],
+  "ski_rack": [
+   714,
+   712,
+   176,
+   119
+  ],
+  "woodpile": [
+   2,
+   848,
+   176,
+   118
+  ],
+  "magpie": [
+   180,
+   848,
+   176,
+   108
+  ],
+  "bench": [
+   358,
+   848,
+   176,
+   103
+  ],
+  "deck": [
+   536,
+   848,
+   176,
+   101
+  ],
+  "restaurant": [
+   714,
+   848,
+   176,
+   81
+  ],
+  "sled": [
+   2,
+   968,
+   176,
+   74
+  ],
+  "station_base": [
+   180,
+   968,
+   176,
+   70
+  ],
+  "hall": [
+   358,
+   968,
+   176,
+   61
+  ],
+  "tractor": [
+   536,
+   968,
+   176,
+   54
+  ],
+  "fence_wood": [
+   714,
+   968,
+   176,
+   42
+  ]
+ },
+ "source": "Phase 2B selected prints + original Papertrails atlas + Phase 3 printed element frames; crop and proportional Lanczos resize only",
+ "phase3_sources": {
+  "ice_heart": {
+   "frame": "ice-heart/front",
+   "page": "/textures/phase3-elements/prints-1.png",
+   "rect": [
+    4,
+    4,
+    512,
+    505
+   ],
+   "source": "sheets/ice-heart.png",
+   "sourceRect": [
+    69,
+    13,
+    777,
+    712
+   ]
+  },
+  "ice_bunny": {
+   "frame": "ice-bunny/side",
+   "page": "/textures/phase3-elements/prints-0.png",
+   "rect": [
+    1473,
+    536,
+    308,
+    512
+   ],
+   "source": "sheets/ice-bunny.png",
+   "sourceRect": [
+    822,
+    26,
+    1410,
+    1004
+   ]
+  },
+  "ice_dala_horse": {
+   "frame": "ice-dala-horse/side",
+   "page": "/textures/phase3-elements/prints-0.png",
+   "rect": [
+    332,
+    4,
+    491,
+    512
+   ],
+   "source": "sheets/ice-dala-horse.png",
+   "sourceRect": [
+    14,
+    15,
+    972,
+    1013
+   ]
+  },
+  "ice_reindeer": {
+   "frame": "ice-reindeer/side",
+   "page": "/textures/phase3-elements/prints-0.png",
+   "rect": [
+    403,
+    536,
+    375,
+    512
+   ],
+   "source": "sheets/ice-reindeer.png",
+   "sourceRect": [
+    85,
+    11,
+    818,
+    1013
+   ]
+  },
+  "record_player": {
+   "frame": "gramophone/idle",
+   "page": "/textures/phase3-elements/prints-0.png",
+   "rect": [
+    317,
+    1056,
+    287,
+    512
+   ],
+   "source": "sheets/gramophone.png",
+   "sourceRect": [
+    20,
+    83,
+    464,
+    874
+   ]
+  },
+  "snow_globe": {
+   "frame": "snow-globe/resting",
+   "page": "/textures/phase3-elements/prints-0.png",
+   "rect": [
+    831,
+    4,
+    476,
+    512
+   ],
+   "source": "sheets/snow-globe-b.png",
+   "sourceRect": [
+    20,
+    13,
+    839,
+    894
+   ]
+  },
+  "envelope": {
+   "frame": "envelope/closed",
+   "page": "/textures/phase3-elements/prints-1.png",
+   "rect": [
+    1044,
+    1003,
+    512,
+    366
+   ],
+   "source": "sheets/envelope.png",
+   "sourceRect": [
+    39,
+    230,
+    879,
+    830
+   ]
+  },
+  "tractor": {
+   "frame": "tractor-sledge/side",
+   "page": "/textures/phase3-elements/prints-2.png",
+   "rect": [
+    4,
+    298,
+    768,
+    238
+   ],
+   "source": "sheets/tractor-sledge.png",
+   "sourceRect": [
+    19,
+    16,
+    1516,
+    479
+   ]
+  },
+  "tube_hut": {
+   "frame": "tube-park/tower-front",
+   "page": "/textures/phase3-elements/prints-0.png",
+   "rect": [
+    4,
+    4,
+    320,
+    524
+   ],
+   "source": "sheets/tube-park.png",
+   "sourceRect": [
+    85,
+    497,
+    405,
+    1021
+   ]
+  },
+  "ski_rack": {
+   "frame": "skis-rack/rack-front",
+   "page": "/textures/phase3-elements/prints-1.png",
+   "rect": [
+    4,
+    1416,
+    512,
+    346
+   ],
+   "source": "sheets/skis-rack.png",
+   "sourceRect": [
+    9,
+    28,
+    848,
+    595
+   ]
+  }
+ }
+}

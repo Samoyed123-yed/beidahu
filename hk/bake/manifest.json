@@ -1,0 +1,322 @@
+{
+  "version": 1,
+  "revision": "r8-seats-1",
+  "density": 64,
+  "sheets": {
+    "seaside": {
+      "sig": "a69a17fa",
+      "bounds": [
+        37.4,
+        -30.6,
+        51.2,
+        23.2
+      ],
+      "files": {
+        "sketch": "seaside.sketch.webp",
+        "twin": "seaside.twin.webp",
+        "base": "seaside.base.webp",
+        "far": "seaside.far.webp"
+      }
+    },
+    "seaside.2": {
+      "sig": "22c83172",
+      "bounds": [
+        83.4,
+        -30.6,
+        32.2,
+        23.2
+      ],
+      "files": {
+        "sketch": "seaside.2.sketch.webp",
+        "twin": "seaside.2.twin.webp",
+        "base": "seaside.2.base.webp",
+        "far": "seaside.2.far.webp"
+      }
+    },
+    "seaside.3": {
+      "sig": "20ba33d9",
+      "bounds": [
+        110.4,
+        -30.6,
+        32.2,
+        23.2
+      ],
+      "files": {
+        "sketch": "seaside.3.sketch.webp",
+        "twin": "seaside.3.twin.webp",
+        "base": "seaside.3.base.webp",
+        "far": "seaside.3.far.webp"
+      }
+    },
+    "shatin": {
+      "sig": "9c7cacbc",
+      "bounds": [
+        -74.6,
+        -42.6,
+        45.2,
+        40.2
+      ],
+      "files": {
+        "sketch": "shatin.sketch.webp",
+        "twin": "shatin.twin.webp",
+        "base": "shatin.base.webp",
+        "far": "shatin.far.webp"
+      }
+    },
+    "shatin.2": {
+      "sig": "dc526118",
+      "bounds": [
+        -74.6,
+        -7.6,
+        45.2,
+        30.2
+      ],
+      "files": {
+        "sketch": "shatin.2.sketch.webp",
+        "twin": "shatin.2.twin.webp",
+        "base": "shatin.2.base.webp",
+        "far": "shatin.2.far.webp"
+      }
+    },
+    "harbour": {
+      "sig": "2ae2343c",
+      "bounds": [
+        -16.6,
+        37.4,
+        45.2,
+        21.2
+      ],
+      "files": {
+        "sketch": "harbour.sketch.webp",
+        "twin": "harbour.twin.webp",
+        "base": "harbour.base.webp",
+        "far": "harbour.far.webp"
+      }
+    },
+    "harbour.2": {
+      "sig": "d20163dd",
+      "bounds": [
+        -16.6,
+        53.4,
+        45.2,
+        29.2
+      ],
+      "files": {
+        "sketch": "harbour.2.sketch.webp",
+        "twin": "harbour.2.twin.webp",
+        "base": "harbour.2.base.webp",
+        "far": "harbour.2.far.webp"
+      }
+    },
+    "parkgate": {
+      "sig": "44ef78e0",
+      "bounds": [
+        -72.6,
+        27.4,
+        21.2,
+        19.2
+      ],
+      "files": {
+        "sketch": "parkgate.sketch.webp",
+        "twin": "parkgate.twin.webp",
+        "base": "parkgate.base.webp",
+        "far": "parkgate.far.webp"
+      }
+    },
+    "parkgate.2": {
+      "sig": "e6805645",
+      "bounds": [
+        -56.6,
+        27.4,
+        32.2,
+        19.200000000000003
+      ],
+      "files": {
+        "sketch": "parkgate.2.sketch.webp",
+        "twin": "parkgate.2.twin.webp",
+        "base": "parkgate.2.base.webp",
+        "far": "parkgate.2.far.webp"
+      }
+    },
+    "country": {
+      "sig": "a22cd333",
+      "bounds": [
+        -134.6,
+        -42.6,
+        35.2,
+        34.2
+      ],
+      "files": {
+        "sketch": "country.sketch.webp",
+        "twin": "country.twin.webp",
+        "base": "country.base.webp",
+        "far": "country.far.webp"
+      }
+    },
+    "country.2": {
+      "sig": "e0d6daca",
+      "bounds": [
+        -104.6,
+        -42.6,
+        35.2,
+        34.2
+      ],
+      "files": {
+        "sketch": "country.2.sketch.webp",
+        "twin": "country.2.twin.webp",
+        "base": "country.2.base.webp",
+        "far": "country.2.far.webp"
+      }
+    },
+    "country.3": {
+      "sig": "f4d3f0d7",
+      "bounds": [
+        -134.6,
+        -13.6,
+        35.2,
+        34.2
+      ],
+      "files": {
+        "sketch": "country.3.sketch.webp",
+        "twin": "country.3.twin.webp",
+        "base": "country.3.base.webp",
+        "far": "country.3.far.webp"
+      }
+    },
+    "country.4": {
+      "sig": "7d7fdc3b",
+      "bounds": [
+        -104.6,
+        -13.6,
+        35.2,
+        34.2
+      ],
+      "files": {
+        "sketch": "country.4.sketch.webp",
+        "twin": "country.4.twin.webp",
+        "base": "country.4.base.webp",
+        "far": "country.4.far.webp"
+      }
+    },
+    "market": {
+      "sig": "6dd95ba3",
+      "bounds": [
+        -42.6,
+        85.4,
+        37.7,
+        45.2
+      ],
+      "files": {
+        "sketch": "market.sketch.webp",
+        "twin": "market.twin.webp",
+        "base": "market.base.webp",
+        "far": "market.far.webp"
+      }
+    },
+    "market.2": {
+      "sig": "dffc1bb3",
+      "bounds": [
+        -10.1,
+        85.4,
+        37.7,
+        45.2
+      ],
+      "files": {
+        "sketch": "market.2.sketch.webp",
+        "twin": "market.2.twin.webp",
+        "base": "market.2.base.webp",
+        "far": "market.2.far.webp"
+      }
+    },
+    "village": {
+      "sig": "ba30824d",
+      "bounds": [
+        121.4,
+        47.4,
+        30.2,
+        41.2
+      ],
+      "files": {
+        "sketch": "village.sketch.webp",
+        "twin": "village.twin.webp",
+        "base": "village.base.webp",
+        "far": "village.far.webp"
+      }
+    },
+    "village.2": {
+      "sig": "1635b35f",
+      "bounds": [
+        146.4,
+        47.4,
+        30.2,
+        41.2
+      ],
+      "files": {
+        "sketch": "village.2.sketch.webp",
+        "twin": "village.2.twin.webp",
+        "base": "village.2.base.webp",
+        "far": "village.2.far.webp"
+      }
+    },
+    "beach": {
+      "sig": "c401a32c",
+      "bounds": [
+        47.4,
+        5.4,
+        47.7,
+        25.2
+      ],
+      "files": {
+        "sketch": "beach.sketch.webp",
+        "twin": "beach.twin.webp",
+        "base": "beach.base.webp",
+        "far": "beach.far.webp"
+      }
+    },
+    "beach.2": {
+      "sig": "060f0f57",
+      "bounds": [
+        89.9,
+        5.4,
+        47.7,
+        25.2
+      ],
+      "files": {
+        "sketch": "beach.2.sketch.webp",
+        "twin": "beach.2.twin.webp",
+        "base": "beach.2.base.webp",
+        "far": "beach.2.far.webp"
+      }
+    },
+    "rail": {
+      "sig": "acc68c8c",
+      "bounds": [
+        -30.800000000000043,
+        -38.65,
+        69.54999999999993,
+        27.299999999999958
+      ],
+      "files": {
+        "sketch": "rail.sketch.webp",
+        "twin": "rail.twin.webp",
+        "base": "rail.base.webp",
+        "far": "rail.far.webp"
+      }
+    },
+    "rail.2": {
+      "sig": "eabca065",
+      "bounds": [
+        12.85,
+        -24.850000000000012,
+        36.399999999999935,
+        50.69999999999998
+      ],
+      "files": {
+        "sketch": "rail.2.sketch.webp",
+        "twin": "rail.2.twin.webp",
+        "base": "rail.2.base.webp",
+        "far": "rail.2.far.webp"
+      }
+    }
+  }
+}

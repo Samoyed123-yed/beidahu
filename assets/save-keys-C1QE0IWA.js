@@ -1,0 +1,1 @@
+var e=`stories:`;function t(e=globalThis.localStorage){let t=[];for(let n=0;n<e.length;n++){let r=e.key(n);r&&r.startsWith(`stories:`)&&t.push(r)}for(let n of t)e.removeItem(n);return t.length}export{t as n,e as t};

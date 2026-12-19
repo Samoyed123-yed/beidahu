@@ -1,0 +1,1 @@
+var e=Object.freeze({secondsPerHour:60,sunrise:6.6,sunset:18,duskStart:17.25,duskEnd:18.75,streetOn:18,streetEnd:18.5});export{e as t};

@@ -1,0 +1,1 @@
+function e(e,t,n){if(!(e?.foldLead>0)||e.phase!==`tunnel`||e.to.id!==t||n<=0)return n;let r=Math.min(.1,e.foldLead);return e.foldLead-=r,n+r}function t(e){e?.needsDraw&&!e.foldLead&&(e.needsDraw=!1)}export{e as n,t};
